@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Luna portrait icon: silver-haired girl with violet eyes -->
+  <rect width="32" height="32" fill="#2b1d3a"/>
+  <!-- hair back -->
+  <path d="M6 14 C6 6, 26 6, 26 14 L26 30 L6 30 Z" fill="#c9b8e8"/>
+  <!-- face -->
+  <rect x="10" y="10" width="12" height="12" fill="#f5d7c4"/>
+  <!-- fringe -->
+  <path d="M10 10 C10 6, 22 6, 22 10 L22 12 L10 12 Z" fill="#d9c6f5"/>
+  <!-- eyes -->
+  <rect x="12" y="15" width="2" height="2" fill="#7b3fbf"/>
+  <rect x="18" y="15" width="2" height="2" fill="#7b3fbf"/>
+  <!-- blush -->
+  <rect x="11" y="18" width="2" height="1" fill="#f2a0a0"/>
+  <rect x="19" y="18" width="2" height="1" fill="#f2a0a0"/>
+  <!-- smile -->
+  <rect x="15" y="19" width="2" height="1" fill="#c76b6b"/>
+  <!-- dress -->
+  <path d="M8 30 L11 22 L21 22 L24 30 Z" fill="#5a3fa0"/>
+  <!-- moon mark -->
+  <path d="M15 3 A6 6 0 0 0 15 9 A4 4 0 0 1 15 3 Z" fill="#ffe98a"/>
+</svg>

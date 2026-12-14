@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "lunacompanion",
+  "version": "1.0.0",
+  "name": "Luna Companion",
+  "description": "A female AI companion, Luna, powered by the Google Gemini API. Each player integrates their own Gemini API key; Luna then recognizes them as her master and answers in chat.",
+  "authors": [
+    "EnderDevelopment"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.lunacompanion.LunaCompanionMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
